@@ -1,23 +1,23 @@
 {
   "metadata": {
     "title": "LottoAnalytics Colombia",
-    "last_updated": "2026-12-07T17:23:54.153590",
+    "last_updated": "2026-12-08T08:21:00.906783",
     "status": "online",
     "publication_status": {
       "baloto": {
-        "is_draw_day": true,
-        "status": "pending_verification",
-        "message": "Sorteo de hoy (2026-12-07) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+        "is_draw_day": false,
+        "status": "up_to_date",
+        "message": "Hoy no es día de sorteo de Baloto. Último sorteo registrado: 2026-12-07."
       },
       "revancha": {
-        "is_draw_day": true,
-        "status": "pending_verification",
-        "message": "Sorteo de hoy (2026-12-07) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+        "is_draw_day": false,
+        "status": "up_to_date",
+        "message": "Hoy no es día de sorteo de Revancha. Último sorteo registrado: 2026-12-07."
       },
       "miloto": {
         "is_draw_day": true,
         "status": "pending_verification",
-        "message": "Sorteo de hoy (2026-12-07) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+        "message": "Sorteo de hoy (2026-12-08) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
       }
     },
     "sync_info": {
@@ -37,19 +37,34 @@
       "latest_draw": {
         "game": "baloto",
         "draw_number": null,
-        "draw_date": "2026-12-05",
+        "draw_date": "2026-12-07",
         "numbers": [
-          3,
-          4,
-          19,
-          23,
-          30
+          2,
+          7,
+          11,
+          34,
+          40
         ],
-        "superball": 10,
+        "superball": 15,
         "jackpot": null,
-        "updated_at": "2026-12-07T17:23:54.800716"
+        "updated_at": "2026-12-08T08:21:01.796071"
       },
       "recent_draws": [
+        {
+          "game": "baloto",
+          "draw_number": null,
+          "draw_date": "2026-12-07",
+          "numbers": [
+            2,
+            7,
+            11,
+            34,
+            40
+          ],
+          "superball": 15,
+          "jackpot": null,
+          "updated_at": "2026-12-08T08:21:01.796071"
+        },
         {
           "game": "baloto",
           "draw_number": null,
@@ -63,7 +78,7 @@
           ],
           "superball": 10,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.800716"
+          "updated_at": "2026-12-08T08:21:01.804979"
         },
         {
           "game": "baloto",
@@ -78,7 +93,7 @@
           ],
           "superball": 10,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.809849"
+          "updated_at": "2026-12-08T08:21:01.813598"
         },
         {
           "game": "baloto",
@@ -93,7 +108,7 @@
           ],
           "superball": 9,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.817127"
+          "updated_at": "2026-12-08T08:21:01.822172"
         },
         {
           "game": "baloto",
@@ -108,22 +123,7 @@
           ],
           "superball": 9,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.824576"
-        },
-        {
-          "game": "baloto",
-          "draw_number": null,
-          "draw_date": "2026-11-25",
-          "numbers": [
-            4,
-            6,
-            26,
-            27,
-            40
-          ],
-          "superball": 6,
-          "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.831808"
+          "updated_at": "2026-12-08T08:21:01.830797"
         },
         {
           "game": "baloto",
@@ -221,11 +221,11 @@
         ],
         [
           "3P-2I",
-          29.09
+          29.7
         ],
         [
           "4P-1I",
-          18.18
+          17.58
         ],
         [
           "1P-4I",
@@ -287,15 +287,6 @@
           "category": "HOT"
         },
         {
-          "number": 4,
-          "count_total": 24,
-          "pct_total": 14.55,
-          "count_recent": 10,
-          "expected_recent": 5.8,
-          "deviation_total": 4.81,
-          "category": "HOT"
-        },
-        {
           "number": 18,
           "count_total": 24,
           "pct_total": 14.55,
@@ -314,6 +305,15 @@
           "category": "COLD"
         },
         {
+          "number": 4,
+          "count_total": 23,
+          "pct_total": 13.94,
+          "count_recent": 9,
+          "expected_recent": 5.8,
+          "deviation_total": 3.81,
+          "category": "HOT"
+        },
+        {
           "number": 5,
           "count_total": 23,
           "pct_total": 13.94,
@@ -323,21 +323,21 @@
           "category": "WARM"
         },
         {
+          "number": 7,
+          "count_total": 23,
+          "pct_total": 13.94,
+          "count_recent": 8,
+          "expected_recent": 5.8,
+          "deviation_total": 3.81,
+          "category": "HOT"
+        },
+        {
           "number": 36,
           "count_total": 23,
           "pct_total": 13.94,
           "count_recent": 7,
           "expected_recent": 5.8,
           "deviation_total": 3.81,
-          "category": "WARM"
-        },
-        {
-          "number": 7,
-          "count_total": 22,
-          "pct_total": 13.33,
-          "count_recent": 7,
-          "expected_recent": 5.8,
-          "deviation_total": 2.81,
           "category": "WARM"
         },
         {
@@ -357,15 +357,6 @@
           "expected_recent": 5.8,
           "deviation_total": 2.81,
           "category": "COLD"
-        },
-        {
-          "number": 6,
-          "count_total": 21,
-          "pct_total": 12.73,
-          "count_recent": 8,
-          "expected_recent": 5.8,
-          "deviation_total": 1.81,
-          "category": "HOT"
         },
         {
           "number": 8,
@@ -404,6 +395,33 @@
           "category": "WARM"
         },
         {
+          "number": 2,
+          "count_total": 20,
+          "pct_total": 12.12,
+          "count_recent": 6,
+          "expected_recent": 5.8,
+          "deviation_total": 0.81,
+          "category": "WARM"
+        },
+        {
+          "number": 6,
+          "count_total": 20,
+          "pct_total": 12.12,
+          "count_recent": 7,
+          "expected_recent": 5.8,
+          "deviation_total": 0.81,
+          "category": "WARM"
+        },
+        {
+          "number": 11,
+          "count_total": 20,
+          "pct_total": 12.12,
+          "count_recent": 10,
+          "expected_recent": 5.8,
+          "deviation_total": 0.81,
+          "category": "HOT"
+        },
+        {
           "number": 22,
           "count_total": 20,
           "pct_total": 12.12,
@@ -422,42 +440,6 @@
           "category": "HOT"
         },
         {
-          "number": 2,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 5,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "WARM"
-        },
-        {
-          "number": 11,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 9,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "HOT"
-        },
-        {
-          "number": 26,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 6,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "WARM"
-        },
-        {
-          "number": 27,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 3,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "COLD"
-        },
-        {
           "number": 39,
           "count_total": 19,
           "pct_total": 11.52,
@@ -465,6 +447,24 @@
           "expected_recent": 5.8,
           "deviation_total": -0.19,
           "category": "HOT"
+        },
+        {
+          "number": 26,
+          "count_total": 18,
+          "pct_total": 10.91,
+          "count_recent": 5,
+          "expected_recent": 5.8,
+          "deviation_total": -1.19,
+          "category": "WARM"
+        },
+        {
+          "number": 27,
+          "count_total": 18,
+          "pct_total": 10.91,
+          "count_recent": 2,
+          "expected_recent": 5.8,
+          "deviation_total": -1.19,
+          "category": "COLD"
         },
         {
           "number": 42,
@@ -621,11 +621,11 @@
         },
         {
           "number": 34,
-          "count_total": 11,
-          "pct_total": 6.67,
-          "count_recent": 3,
+          "count_total": 12,
+          "pct_total": 7.27,
+          "count_recent": 4,
           "expected_recent": 5.8,
-          "deviation_total": -8.19,
+          "deviation_total": -7.19,
           "category": "COLD"
         }
       ],
@@ -667,22 +667,22 @@
           "count_recent": 5
         },
         {
-          "number": 6,
+          "number": 15,
           "count_total": 11,
           "pct_total": 6.67,
-          "count_recent": 3
+          "count_recent": 2
+        },
+        {
+          "number": 6,
+          "count_total": 10,
+          "pct_total": 6.06,
+          "count_recent": 2
         },
         {
           "number": 13,
           "count_total": 10,
           "pct_total": 6.06,
           "count_recent": 2
-        },
-        {
-          "number": 15,
-          "count_total": 10,
-          "pct_total": 6.06,
-          "count_recent": 1
         },
         {
           "number": 5,
@@ -728,14 +728,6 @@
         }
       ],
       "gaps": [
-        {
-          "number": 34,
-          "current_gap": 40,
-          "avg_interval": 10.4,
-          "max_gap": 44,
-          "overdue_index": 3.85,
-          "status": "RETRASADO"
-        },
         {
           "number": 28,
           "current_gap": 35,
@@ -806,6 +798,14 @@
           "avg_interval": 10.3,
           "max_gap": 36,
           "overdue_index": 1.17,
+          "status": "REGULAR"
+        },
+        {
+          "number": 26,
+          "current_gap": 11,
+          "avg_interval": 8.8,
+          "max_gap": 23,
+          "overdue_index": 1.25,
           "status": "REGULAR"
         },
         {
@@ -881,14 +881,6 @@
           "status": "FRECUENTE"
         },
         {
-          "number": 11,
-          "current_gap": 5,
-          "avg_interval": 8.6,
-          "max_gap": 30,
-          "overdue_index": 0.58,
-          "status": "FRECUENTE"
-        },
-        {
           "number": 18,
           "current_gap": 5,
           "avg_interval": 6.9,
@@ -913,175 +905,175 @@
           "status": "FRECUENTE"
         },
         {
-          "number": 26,
-          "current_gap": 4,
-          "avg_interval": 8.7,
-          "max_gap": 23,
-          "overdue_index": 0.46,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 40,
-          "current_gap": 4,
-          "avg_interval": 10.7,
-          "max_gap": 41,
-          "overdue_index": 0.37,
-          "status": "FRECUENTE"
-        },
-        {
           "number": 5,
-          "current_gap": 3,
+          "current_gap": 4,
           "avg_interval": 7.1,
           "max_gap": 23,
-          "overdue_index": 0.42,
+          "overdue_index": 0.56,
           "status": "FRECUENTE"
         },
         {
           "number": 6,
-          "current_gap": 3,
-          "avg_interval": 8.0,
+          "current_gap": 4,
+          "avg_interval": 8.3,
           "max_gap": 25,
-          "overdue_index": 0.38,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 7,
-          "current_gap": 3,
-          "avg_interval": 7.2,
-          "max_gap": 23,
-          "overdue_index": 0.42,
+          "overdue_index": 0.48,
           "status": "FRECUENTE"
         },
         {
           "number": 33,
-          "current_gap": 3,
-          "avg_interval": 11.4,
-          "max_gap": 35,
-          "overdue_index": 0.26,
+          "current_gap": 4,
+          "avg_interval": 11.3,
+          "max_gap": 34,
+          "overdue_index": 0.35,
           "status": "FRECUENTE"
         },
         {
           "number": 35,
-          "current_gap": 3,
+          "current_gap": 4,
           "avg_interval": 6.6,
           "max_gap": 20,
-          "overdue_index": 0.45,
+          "overdue_index": 0.61,
           "status": "FRECUENTE"
         },
         {
           "number": 8,
-          "current_gap": 2,
-          "avg_interval": 8.0,
+          "current_gap": 3,
+          "avg_interval": 7.9,
           "max_gap": 20,
-          "overdue_index": 0.25,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 16,
-          "current_gap": 2,
-          "avg_interval": 5.3,
-          "max_gap": 19,
           "overdue_index": 0.38,
           "status": "FRECUENTE"
         },
         {
+          "number": 16,
+          "current_gap": 3,
+          "avg_interval": 5.2,
+          "max_gap": 19,
+          "overdue_index": 0.57,
+          "status": "FRECUENTE"
+        },
+        {
           "number": 21,
-          "current_gap": 2,
-          "avg_interval": 12.4,
+          "current_gap": 3,
+          "avg_interval": 12.3,
           "max_gap": 31,
-          "overdue_index": 0.16,
+          "overdue_index": 0.24,
           "status": "FRECUENTE"
         },
         {
           "number": 36,
-          "current_gap": 2,
-          "avg_interval": 7.0,
+          "current_gap": 3,
+          "avg_interval": 6.9,
           "max_gap": 31,
-          "overdue_index": 0.29,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 2,
-          "current_gap": 1,
-          "avg_interval": 9.1,
-          "max_gap": 34,
-          "overdue_index": 0.11,
+          "overdue_index": 0.43,
           "status": "FRECUENTE"
         },
         {
           "number": 9,
-          "current_gap": 1,
+          "current_gap": 2,
           "avg_interval": 9.7,
           "max_gap": 28,
-          "overdue_index": 0.1,
+          "overdue_index": 0.21,
           "status": "FRECUENTE"
         },
         {
           "number": 27,
-          "current_gap": 1,
-          "avg_interval": 8.6,
+          "current_gap": 2,
+          "avg_interval": 9.1,
           "max_gap": 33,
-          "overdue_index": 0.12,
+          "overdue_index": 0.22,
           "status": "FRECUENTE"
         },
         {
           "number": 42,
-          "current_gap": 1,
-          "avg_interval": 9.3,
+          "current_gap": 2,
+          "avg_interval": 9.2,
           "max_gap": 27,
-          "overdue_index": 0.11,
+          "overdue_index": 0.22,
           "status": "FRECUENTE"
         },
         {
           "number": 3,
-          "current_gap": 0,
-          "avg_interval": 10.5,
+          "current_gap": 1,
+          "avg_interval": 10.4,
           "max_gap": 35,
-          "overdue_index": 0.0,
+          "overdue_index": 0.1,
           "status": "FRECUENTE"
         },
         {
           "number": 4,
-          "current_gap": 0,
-          "avg_interval": 7.0,
+          "current_gap": 1,
+          "avg_interval": 7.2,
           "max_gap": 30,
-          "overdue_index": 0.0,
+          "overdue_index": 0.14,
           "status": "FRECUENTE"
         },
         {
           "number": 19,
+          "current_gap": 1,
+          "avg_interval": 10.4,
+          "max_gap": 30,
+          "overdue_index": 0.1,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 23,
+          "current_gap": 1,
+          "avg_interval": 10.8,
+          "max_gap": 26,
+          "overdue_index": 0.09,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 30,
+          "current_gap": 1,
+          "avg_interval": 6.4,
+          "max_gap": 18,
+          "overdue_index": 0.16,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 2,
           "current_gap": 0,
-          "avg_interval": 10.5,
+          "avg_interval": 8.6,
+          "max_gap": 34,
+          "overdue_index": 0.0,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 7,
+          "current_gap": 0,
+          "avg_interval": 7.0,
+          "max_gap": 23,
+          "overdue_index": 0.0,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 11,
+          "current_gap": 0,
+          "avg_interval": 8.4,
           "max_gap": 30,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
-          "number": 23,
+          "number": 34,
           "current_gap": 0,
-          "avg_interval": 10.8,
-          "max_gap": 26,
+          "avg_interval": 13.1,
+          "max_gap": 44,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
-          "number": 30,
+          "number": 40,
           "current_gap": 0,
-          "avg_interval": 6.4,
-          "max_gap": 18,
+          "avg_interval": 11.0,
+          "max_gap": 41,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         }
       ],
       "critical_radar": [
-        {
-          "number": 34,
-          "current_gap": 40,
-          "avg_interval": 10.4,
-          "max_gap": 44,
-          "overdue_index": 3.85,
-          "status": "RETRASADO"
-        },
         {
           "number": 28,
           "current_gap": 35,
@@ -1206,19 +1198,19 @@
         },
         {
           "pair": [
-            4,
-            6
+            9,
+            35
           ],
           "count": 6,
           "pct": 3.64
         },
         {
           "pair": [
-            9,
-            35
+            8,
+            16
           ],
-          "count": 6,
-          "pct": 3.64
+          "count": 5,
+          "pct": 3.03
         }
       ],
       "top_triplets": [
@@ -1317,54 +1309,54 @@
         {
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
-            4,
-            7,
-            19,
-            28,
-            33
+            1,
+            13,
+            14,
+            26,
+            34
           ],
-          "superball": 11,
-          "sum": 91,
-          "rationale": "Suma 91 en rango óptimo [87-129], balance par/impar equilibrado y dispersión controlada."
+          "superball": 3,
+          "sum": 88,
+          "rationale": "Suma 88 en rango óptimo [87-129], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
-            15,
-            16,
+            11,
             18,
-            36,
+            28,
+            30,
             41
           ],
-          "superball": 9,
-          "sum": 126,
-          "rationale": "Incluye pareja frecuente [16, 36] y balotas en racha reciente con Superbalota caliente."
+          "superball": 10,
+          "sum": 128,
+          "rationale": "Incluye pareja frecuente [28, 30] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
           "numbers": [
             1,
-            5,
+            4,
             24,
-            34,
-            36
+            35,
+            37
           ],
-          "superball": 7,
-          "sum": 100,
-          "rationale": "Reversión a la media con rezagados [24, 34, 1] y anclas de alta frecuencia [5, 36]."
+          "superball": 4,
+          "sum": 101,
+          "rationale": "Reversión a la media con rezagados [24, 37, 1] y anclas de alta frecuencia [4, 35]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
-            1,
-            8,
+            4,
             13,
-            32,
-            37
+            30,
+            38,
+            39
           ],
-          "superball": 6,
-          "sum": 91,
-          "rationale": "Optimización de premio individual: incluye balotas altas [37, 32] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "superball": 2,
+          "sum": 124,
+          "rationale": "Optimización de premio individual: incluye balotas altas [39, 38] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     },
@@ -1378,19 +1370,34 @@
       "latest_draw": {
         "game": "revancha",
         "draw_number": null,
-        "draw_date": "2026-12-05",
+        "draw_date": "2026-12-07",
         "numbers": [
-          15,
-          20,
-          23,
-          28,
+          8,
+          9,
+          24,
+          29,
           37
         ],
-        "superball": 13,
+        "superball": 8,
         "jackpot": null,
-        "updated_at": "2026-12-07T17:23:54.804371"
+        "updated_at": "2026-12-08T08:21:01.800614"
       },
       "recent_draws": [
+        {
+          "game": "revancha",
+          "draw_number": null,
+          "draw_date": "2026-12-07",
+          "numbers": [
+            8,
+            9,
+            24,
+            29,
+            37
+          ],
+          "superball": 8,
+          "jackpot": null,
+          "updated_at": "2026-12-08T08:21:01.800614"
+        },
         {
           "game": "revancha",
           "draw_number": null,
@@ -1404,7 +1411,7 @@
           ],
           "superball": 13,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.804371"
+          "updated_at": "2026-12-08T08:21:01.809350"
         },
         {
           "game": "revancha",
@@ -1419,7 +1426,7 @@
           ],
           "superball": 4,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.813540"
+          "updated_at": "2026-12-08T08:21:01.817842"
         },
         {
           "game": "revancha",
@@ -1434,7 +1441,7 @@
           ],
           "superball": 1,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.820757"
+          "updated_at": "2026-12-08T08:21:01.826486"
         },
         {
           "game": "revancha",
@@ -1449,22 +1456,7 @@
           ],
           "superball": 8,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.828218"
-        },
-        {
-          "game": "revancha",
-          "draw_number": null,
-          "draw_date": "2026-11-25",
-          "numbers": [
-            9,
-            10,
-            15,
-            26,
-            31
-          ],
-          "superball": 7,
-          "jackpot": null,
-          "updated_at": "2026-12-07T17:23:54.835453"
+          "updated_at": "2026-12-08T08:21:01.835006"
         },
         {
           "game": "revancha",
@@ -1543,7 +1535,7 @@
         }
       ],
       "sum_metrics": {
-        "mean": 108.9,
+        "mean": 109.0,
         "median": 107.0,
         "std": 28.2,
         "min": 52,
@@ -1584,11 +1576,11 @@
       "number_stats": [
         {
           "number": 8,
-          "count_total": 28,
-          "pct_total": 16.97,
-          "count_recent": 6,
+          "count_total": 29,
+          "pct_total": 17.58,
+          "count_recent": 7,
           "expected_recent": 5.8,
-          "deviation_total": 8.81,
+          "deviation_total": 9.81,
           "category": "WARM"
         },
         {
@@ -1637,6 +1629,15 @@
           "category": "WARM"
         },
         {
+          "number": 29,
+          "count_total": 23,
+          "pct_total": 13.94,
+          "count_recent": 6,
+          "expected_recent": 5.8,
+          "deviation_total": 3.81,
+          "category": "WARM"
+        },
+        {
           "number": 33,
           "count_total": 23,
           "pct_total": 13.94,
@@ -1650,15 +1651,6 @@
           "count_total": 22,
           "pct_total": 13.33,
           "count_recent": 7,
-          "expected_recent": 5.8,
-          "deviation_total": 2.81,
-          "category": "WARM"
-        },
-        {
-          "number": 29,
-          "count_total": 22,
-          "pct_total": 13.33,
-          "count_recent": 5,
           "expected_recent": 5.8,
           "deviation_total": 2.81,
           "category": "WARM"
@@ -1689,6 +1681,15 @@
           "expected_recent": 5.8,
           "deviation_total": 1.81,
           "category": "WARM"
+        },
+        {
+          "number": 37,
+          "count_total": 21,
+          "pct_total": 12.73,
+          "count_recent": 9,
+          "expected_recent": 5.8,
+          "deviation_total": 1.81,
+          "category": "HOT"
         },
         {
           "number": 38,
@@ -1736,6 +1737,15 @@
           "category": "WARM"
         },
         {
+          "number": 24,
+          "count_total": 20,
+          "pct_total": 12.12,
+          "count_recent": 6,
+          "expected_recent": 5.8,
+          "deviation_total": 0.81,
+          "category": "WARM"
+        },
+        {
           "number": 34,
           "count_total": 20,
           "pct_total": 12.12,
@@ -1745,34 +1755,7 @@
           "category": "COLD"
         },
         {
-          "number": 37,
-          "count_total": 20,
-          "pct_total": 12.12,
-          "count_recent": 8,
-          "expected_recent": 5.8,
-          "deviation_total": 0.81,
-          "category": "HOT"
-        },
-        {
           "number": 6,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 5,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "WARM"
-        },
-        {
-          "number": 15,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 8,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "HOT"
-        },
-        {
-          "number": 24,
           "count_total": 19,
           "pct_total": 11.52,
           "count_recent": 5,
@@ -1790,15 +1773,6 @@
           "category": "WARM"
         },
         {
-          "number": 31,
-          "count_total": 19,
-          "pct_total": 11.52,
-          "count_recent": 6,
-          "expected_recent": 5.8,
-          "deviation_total": -0.19,
-          "category": "WARM"
-        },
-        {
           "number": 4,
           "count_total": 18,
           "pct_total": 10.91,
@@ -1806,6 +1780,24 @@
           "expected_recent": 5.8,
           "deviation_total": -1.19,
           "category": "HOT"
+        },
+        {
+          "number": 15,
+          "count_total": 18,
+          "pct_total": 10.91,
+          "count_recent": 7,
+          "expected_recent": 5.8,
+          "deviation_total": -1.19,
+          "category": "WARM"
+        },
+        {
+          "number": 31,
+          "count_total": 18,
+          "pct_total": 10.91,
+          "count_recent": 5,
+          "expected_recent": 5.8,
+          "deviation_total": -1.19,
+          "category": "WARM"
         },
         {
           "number": 32,
@@ -1824,15 +1816,6 @@
           "expected_recent": 5.8,
           "deviation_total": -2.19,
           "category": "COLD"
-        },
-        {
-          "number": 10,
-          "count_total": 17,
-          "pct_total": 10.3,
-          "count_recent": 7,
-          "expected_recent": 5.8,
-          "deviation_total": -2.19,
-          "category": "WARM"
         },
         {
           "number": 16,
@@ -1898,6 +1881,15 @@
           "category": "WARM"
         },
         {
+          "number": 10,
+          "count_total": 16,
+          "pct_total": 9.7,
+          "count_recent": 6,
+          "expected_recent": 5.8,
+          "deviation_total": -3.19,
+          "category": "WARM"
+        },
+        {
           "number": 13,
           "count_total": 16,
           "pct_total": 9.7,
@@ -1943,16 +1935,16 @@
           "category": "COLD"
         },
         {
-          "number": 26,
-          "count_total": 14,
-          "pct_total": 8.48,
-          "count_recent": 4,
+          "number": 11,
+          "count_total": 13,
+          "pct_total": 7.88,
+          "count_recent": 3,
           "expected_recent": 5.8,
-          "deviation_total": -5.19,
+          "deviation_total": -6.19,
           "category": "COLD"
         },
         {
-          "number": 11,
+          "number": 26,
           "count_total": 13,
           "pct_total": 7.88,
           "count_recent": 3,
@@ -2020,22 +2012,16 @@
           "count_recent": 6
         },
         {
+          "number": 8,
+          "count_total": 10,
+          "pct_total": 6.06,
+          "count_recent": 4
+        },
+        {
           "number": 5,
           "count_total": 9,
           "pct_total": 5.45,
           "count_recent": 5
-        },
-        {
-          "number": 7,
-          "count_total": 9,
-          "pct_total": 5.45,
-          "count_recent": 3
-        },
-        {
-          "number": 8,
-          "count_total": 9,
-          "pct_total": 5.45,
-          "count_recent": 3
         },
         {
           "number": 9,
@@ -2048,6 +2034,12 @@
           "count_total": 9,
           "pct_total": 5.45,
           "count_recent": 3
+        },
+        {
+          "number": 7,
+          "count_total": 8,
+          "pct_total": 4.85,
+          "count_recent": 2
         },
         {
           "number": 16,
@@ -2123,14 +2115,6 @@
           "avg_interval": 7.9,
           "max_gap": 28,
           "overdue_index": 1.52,
-          "status": "RETRASADO"
-        },
-        {
-          "number": 29,
-          "current_gap": 12,
-          "avg_interval": 7.1,
-          "max_gap": 17,
-          "overdue_index": 1.68,
           "status": "RETRASADO"
         },
         {
@@ -2246,12 +2230,12 @@
           "status": "FRECUENTE"
         },
         {
-          "number": 24,
+          "number": 26,
           "current_gap": 6,
-          "avg_interval": 8.6,
-          "max_gap": 29,
-          "overdue_index": 0.7,
-          "status": "REGULAR"
+          "avg_interval": 12.0,
+          "max_gap": 32,
+          "overdue_index": 0.5,
+          "status": "FRECUENTE"
         },
         {
           "number": 4,
@@ -2259,6 +2243,14 @@
           "avg_interval": 8.8,
           "max_gap": 26,
           "overdue_index": 0.57,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 10,
+          "current_gap": 5,
+          "avg_interval": 9.9,
+          "max_gap": 27,
+          "overdue_index": 0.51,
           "status": "FRECUENTE"
         },
         {
@@ -2270,146 +2262,146 @@
           "status": "FRECUENTE"
         },
         {
-          "number": 9,
-          "current_gap": 4,
-          "avg_interval": 8.3,
-          "max_gap": 21,
-          "overdue_index": 0.48,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 10,
-          "current_gap": 4,
-          "avg_interval": 9.3,
-          "max_gap": 27,
-          "overdue_index": 0.43,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 26,
-          "current_gap": 4,
-          "avg_interval": 11.2,
-          "max_gap": 32,
-          "overdue_index": 0.36,
-          "status": "FRECUENTE"
-        },
-        {
           "number": 25,
-          "current_gap": 3,
-          "avg_interval": 7.0,
+          "current_gap": 4,
+          "avg_interval": 6.9,
           "max_gap": 33,
-          "overdue_index": 0.43,
+          "overdue_index": 0.58,
           "status": "FRECUENTE"
         },
         {
           "number": 30,
-          "current_gap": 3,
+          "current_gap": 4,
           "avg_interval": 8.1,
           "max_gap": 47,
-          "overdue_index": 0.37,
+          "overdue_index": 0.5,
           "status": "FRECUENTE"
         },
         {
           "number": 35,
-          "current_gap": 3,
-          "avg_interval": 10.9,
-          "max_gap": 28,
-          "overdue_index": 0.27,
+          "current_gap": 4,
+          "avg_interval": 10.8,
+          "max_gap": 27,
+          "overdue_index": 0.37,
           "status": "FRECUENTE"
         },
         {
           "number": 13,
-          "current_gap": 2,
+          "current_gap": 3,
           "avg_interval": 10.3,
           "max_gap": 27,
-          "overdue_index": 0.19,
+          "overdue_index": 0.29,
           "status": "FRECUENTE"
         },
         {
           "number": 14,
-          "current_gap": 2,
+          "current_gap": 3,
           "avg_interval": 10.3,
           "max_gap": 28,
-          "overdue_index": 0.19,
+          "overdue_index": 0.29,
           "status": "FRECUENTE"
         },
         {
           "number": 33,
-          "current_gap": 2,
-          "avg_interval": 7.4,
+          "current_gap": 3,
+          "avg_interval": 7.3,
           "max_gap": 31,
-          "overdue_index": 0.27,
+          "overdue_index": 0.41,
           "status": "FRECUENTE"
         },
         {
           "number": 1,
-          "current_gap": 1,
+          "current_gap": 2,
           "avg_interval": 7.3,
           "max_gap": 22,
-          "overdue_index": 0.14,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 8,
-          "current_gap": 1,
-          "avg_interval": 5.9,
-          "max_gap": 15,
-          "overdue_index": 0.17,
+          "overdue_index": 0.28,
           "status": "FRECUENTE"
         },
         {
           "number": 31,
-          "current_gap": 1,
-          "avg_interval": 8.9,
+          "current_gap": 2,
+          "avg_interval": 9.4,
           "max_gap": 28,
-          "overdue_index": 0.11,
+          "overdue_index": 0.21,
           "status": "FRECUENTE"
         },
         {
           "number": 39,
-          "current_gap": 1,
-          "avg_interval": 10.7,
+          "current_gap": 2,
+          "avg_interval": 10.6,
           "max_gap": 24,
-          "overdue_index": 0.09,
+          "overdue_index": 0.19,
           "status": "FRECUENTE"
         },
         {
           "number": 15,
-          "current_gap": 0,
-          "avg_interval": 8.9,
+          "current_gap": 1,
+          "avg_interval": 9.4,
           "max_gap": 24,
-          "overdue_index": 0.0,
+          "overdue_index": 0.11,
           "status": "FRECUENTE"
         },
         {
           "number": 20,
-          "current_gap": 0,
+          "current_gap": 1,
           "avg_interval": 8.0,
+          "max_gap": 28,
+          "overdue_index": 0.13,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 23,
+          "current_gap": 1,
+          "avg_interval": 6.7,
+          "max_gap": 23,
+          "overdue_index": 0.15,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 28,
+          "current_gap": 1,
+          "avg_interval": 8.1,
+          "max_gap": 27,
+          "overdue_index": 0.12,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 8,
+          "current_gap": 0,
+          "avg_interval": 5.8,
+          "max_gap": 15,
+          "overdue_index": 0.0,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 9,
+          "current_gap": 0,
+          "avg_interval": 8.5,
+          "max_gap": 21,
+          "overdue_index": 0.0,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 24,
+          "current_gap": 0,
+          "avg_interval": 8.5,
           "max_gap": 29,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
-          "number": 23,
+          "number": 29,
           "current_gap": 0,
-          "avg_interval": 6.8,
-          "max_gap": 23,
-          "overdue_index": 0.0,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 28,
-          "current_gap": 0,
-          "avg_interval": 8.2,
-          "max_gap": 27,
+          "avg_interval": 7.4,
+          "max_gap": 17,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
           "number": 37,
           "current_gap": 0,
-          "avg_interval": 7.2,
-          "max_gap": 17,
+          "avg_interval": 6.8,
+          "max_gap": 16,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         }
@@ -2470,14 +2462,6 @@
           "max_gap": 28,
           "overdue_index": 1.52,
           "status": "RETRASADO"
-        },
-        {
-          "number": 29,
-          "current_gap": 12,
-          "avg_interval": 7.1,
-          "max_gap": 17,
-          "overdue_index": 1.68,
-          "status": "RETRASADO"
         }
       ],
       "top_pairs": [
@@ -2488,6 +2472,22 @@
           ],
           "count": 8,
           "pct": 4.85
+        },
+        {
+          "pair": [
+            8,
+            9
+          ],
+          "count": 6,
+          "pct": 3.64
+        },
+        {
+          "pair": [
+            29,
+            37
+          ],
+          "count": 6,
+          "pct": 3.64
         },
         {
           "pair": [
@@ -2539,24 +2539,8 @@
         },
         {
           "pair": [
-            28,
-            37
-          ],
-          "count": 5,
-          "pct": 3.03
-        },
-        {
-          "pair": [
-            8,
-            28
-          ],
-          "count": 5,
-          "pct": 3.03
-        },
-        {
-          "pair": [
-            8,
-            31
+            9,
+            29
           ],
           "count": 5,
           "pct": 3.03
@@ -2601,6 +2585,24 @@
         },
         {
           "triplet": [
+            8,
+            9,
+            29
+          ],
+          "count": 2,
+          "pct": 1.21
+        },
+        {
+          "triplet": [
+            24,
+            29,
+            37
+          ],
+          "count": 2,
+          "pct": 1.21
+        },
+        {
+          "triplet": [
             15,
             20,
             23
@@ -2634,24 +2636,6 @@
           ],
           "count": 2,
           "pct": 1.21
-        },
-        {
-          "triplet": [
-            8,
-            28,
-            39
-          ],
-          "count": 2,
-          "pct": 1.21
-        },
-        {
-          "triplet": [
-            8,
-            31,
-            39
-          ],
-          "count": 2,
-          "pct": 1.21
         }
       ],
       "predictions": [
@@ -2659,53 +2643,53 @@
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
             2,
-            17,
-            23,
-            26,
-            37
+            10,
+            13,
+            36,
+            41
           ],
-          "superball": 8,
-          "sum": 105,
-          "rationale": "Suma 105 en rango óptimo [86-131], balance par/impar equilibrado y dispersión controlada."
+          "superball": 4,
+          "sum": 102,
+          "rationale": "Suma 102 en rango óptimo [86-131], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
-            12,
+            4,
             20,
-            24,
             29,
-            39
+            30,
+            37
           ],
           "superball": 2,
-          "sum": 124,
+          "sum": 120,
           "rationale": "Incluye pareja frecuente [20, 29] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
           "numbers": [
-            7,
+            3,
             8,
             12,
-            34,
-            41
+            41,
+            43
           ],
-          "superball": 11,
-          "sum": 102,
-          "rationale": "Reversión a la media con rezagados [34, 7, 41] y anclas de alta frecuencia [12, 8]."
+          "superball": 12,
+          "sum": 107,
+          "rationale": "Reversión a la media con rezagados [3, 43, 41] y anclas de alta frecuencia [8, 12]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
-            13,
-            16,
-            29,
-            32,
-            33
+            7,
+            19,
+            22,
+            37,
+            42
           ],
-          "superball": 1,
-          "sum": 123,
-          "rationale": "Optimización de premio individual: incluye balotas altas [33, 32] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "superball": 11,
+          "sum": 127,
+          "rationale": "Optimización de premio individual: incluye balotas altas [42, 37] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     },
@@ -2719,19 +2703,34 @@
       "latest_draw": {
         "game": "miloto",
         "draw_number": null,
-        "draw_date": "2026-12-04",
+        "draw_date": "2026-12-07",
         "numbers": [
-          6,
+          1,
+          5,
           7,
-          10,
-          19,
-          21
+          9,
+          34
         ],
         "superball": null,
         "jackpot": null,
-        "updated_at": "2026-12-07T17:23:55.350790"
+        "updated_at": "2026-12-08T08:21:02.633157"
       },
       "recent_draws": [
+        {
+          "game": "miloto",
+          "draw_number": null,
+          "draw_date": "2026-12-07",
+          "numbers": [
+            1,
+            5,
+            7,
+            9,
+            34
+          ],
+          "superball": null,
+          "jackpot": null,
+          "updated_at": "2026-12-08T08:21:02.633157"
+        },
         {
           "game": "miloto",
           "draw_number": null,
@@ -2745,7 +2744,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.350790"
+          "updated_at": "2026-12-08T08:21:02.638399"
         },
         {
           "game": "miloto",
@@ -2760,7 +2759,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.355298"
+          "updated_at": "2026-12-08T08:21:02.643047"
         },
         {
           "game": "miloto",
@@ -2775,7 +2774,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.359226"
+          "updated_at": "2026-12-08T08:21:02.647552"
         },
         {
           "game": "miloto",
@@ -2790,7 +2789,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.366498"
+          "updated_at": "2026-12-08T08:21:02.652013"
         },
         {
           "game": "miloto",
@@ -2805,7 +2804,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.370317"
+          "updated_at": "2026-12-08T08:21:02.656477"
         },
         {
           "game": "miloto",
@@ -2820,7 +2819,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.374180"
+          "updated_at": "2026-12-08T08:21:02.660893"
         },
         {
           "game": "miloto",
@@ -2835,7 +2834,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.378007"
+          "updated_at": "2026-12-08T08:21:02.665282"
         },
         {
           "game": "miloto",
@@ -2850,7 +2849,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.381949"
+          "updated_at": "2026-12-08T08:21:02.669747"
         },
         {
           "game": "miloto",
@@ -2865,28 +2864,13 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.385844"
-        },
-        {
-          "game": "miloto",
-          "draw_number": null,
-          "draw_date": "2026-11-19",
-          "numbers": [
-            3,
-            4,
-            6,
-            17,
-            31
-          ],
-          "superball": null,
-          "jackpot": null,
-          "updated_at": "2026-12-07T17:23:55.389742"
+          "updated_at": "2026-12-08T08:21:02.674187"
         }
       ],
       "sum_metrics": {
-        "mean": 97.4,
+        "mean": 97.3,
         "median": 99.0,
-        "std": 24.7,
+        "std": 24.8,
         "min": 35,
         "max": 156,
         "q25": 79,
@@ -2899,7 +2883,7 @@
       "parity_distribution": [
         [
           "2P-3I",
-          37.71
+          37.14
         ],
         [
           "3P-2I",
@@ -2907,7 +2891,7 @@
         ],
         [
           "1P-4I",
-          17.71
+          18.29
         ],
         [
           "4P-1I",
@@ -2925,11 +2909,11 @@
       "number_stats": [
         {
           "number": 3,
-          "count_total": 30,
-          "pct_total": 17.14,
-          "count_recent": 6,
+          "count_total": 29,
+          "pct_total": 16.57,
+          "count_recent": 5,
           "expected_recent": 6.4,
-          "deviation_total": 7.56,
+          "deviation_total": 6.56,
           "category": "WARM"
         },
         {
@@ -2943,11 +2927,11 @@
         },
         {
           "number": 1,
-          "count_total": 27,
-          "pct_total": 15.43,
-          "count_recent": 7,
+          "count_total": 28,
+          "pct_total": 16.0,
+          "count_recent": 8,
           "expected_recent": 6.4,
-          "deviation_total": 4.56,
+          "deviation_total": 5.56,
           "category": "WARM"
         },
         {
@@ -2978,15 +2962,6 @@
           "category": "WARM"
         },
         {
-          "number": 4,
-          "count_total": 26,
-          "pct_total": 14.86,
-          "count_recent": 10,
-          "expected_recent": 6.4,
-          "deviation_total": 3.56,
-          "category": "HOT"
-        },
-        {
           "number": 13,
           "count_total": 26,
           "pct_total": 14.86,
@@ -3005,6 +2980,24 @@
           "category": "WARM"
         },
         {
+          "number": 4,
+          "count_total": 25,
+          "pct_total": 14.29,
+          "count_recent": 9,
+          "expected_recent": 6.4,
+          "deviation_total": 2.56,
+          "category": "HOT"
+        },
+        {
+          "number": 5,
+          "count_total": 25,
+          "pct_total": 14.29,
+          "count_recent": 10,
+          "expected_recent": 6.4,
+          "deviation_total": 2.56,
+          "category": "HOT"
+        },
+        {
           "number": 24,
           "count_total": 25,
           "pct_total": 14.29,
@@ -3020,33 +3013,6 @@
           "count_recent": 8,
           "expected_recent": 6.4,
           "deviation_total": 2.56,
-          "category": "WARM"
-        },
-        {
-          "number": 31,
-          "count_total": 25,
-          "pct_total": 14.29,
-          "count_recent": 11,
-          "expected_recent": 6.4,
-          "deviation_total": 2.56,
-          "category": "HOT"
-        },
-        {
-          "number": 5,
-          "count_total": 24,
-          "pct_total": 13.71,
-          "count_recent": 9,
-          "expected_recent": 6.4,
-          "deviation_total": 1.56,
-          "category": "HOT"
-        },
-        {
-          "number": 17,
-          "count_total": 24,
-          "pct_total": 13.71,
-          "count_recent": 8,
-          "expected_recent": 6.4,
-          "deviation_total": 1.56,
           "category": "WARM"
         },
         {
@@ -3068,6 +3034,15 @@
           "category": "WARM"
         },
         {
+          "number": 31,
+          "count_total": 24,
+          "pct_total": 13.71,
+          "count_recent": 10,
+          "expected_recent": 6.4,
+          "deviation_total": 1.56,
+          "category": "HOT"
+        },
+        {
           "number": 36,
           "count_total": 24,
           "pct_total": 13.71,
@@ -3084,6 +3059,15 @@
           "expected_recent": 6.4,
           "deviation_total": 0.56,
           "category": "COLD"
+        },
+        {
+          "number": 17,
+          "count_total": 23,
+          "pct_total": 13.14,
+          "count_recent": 7,
+          "expected_recent": 6.4,
+          "deviation_total": 0.56,
+          "category": "WARM"
         },
         {
           "number": 21,
@@ -3131,15 +3115,6 @@
           "category": "WARM"
         },
         {
-          "number": 6,
-          "count_total": 21,
-          "pct_total": 12.0,
-          "count_recent": 5,
-          "expected_recent": 6.4,
-          "deviation_total": -1.44,
-          "category": "WARM"
-        },
-        {
           "number": 29,
           "count_total": 21,
           "pct_total": 12.0,
@@ -3156,6 +3131,15 @@
           "expected_recent": 6.4,
           "deviation_total": -1.44,
           "category": "WARM"
+        },
+        {
+          "number": 6,
+          "count_total": 20,
+          "pct_total": 11.43,
+          "count_recent": 4,
+          "expected_recent": 6.4,
+          "deviation_total": -2.44,
+          "category": "COLD"
         },
         {
           "number": 10,
@@ -3185,6 +3169,15 @@
           "category": "COLD"
         },
         {
+          "number": 34,
+          "count_total": 20,
+          "pct_total": 11.43,
+          "count_recent": 5,
+          "expected_recent": 6.4,
+          "deviation_total": -2.44,
+          "category": "WARM"
+        },
+        {
           "number": 37,
           "count_total": 20,
           "pct_total": 11.43,
@@ -3194,13 +3187,13 @@
           "category": "WARM"
         },
         {
-          "number": 34,
+          "number": 9,
           "count_total": 19,
           "pct_total": 10.86,
-          "count_recent": 4,
+          "count_recent": 7,
           "expected_recent": 6.4,
           "deviation_total": -3.44,
-          "category": "COLD"
+          "category": "WARM"
         },
         {
           "number": 39,
@@ -3212,15 +3205,6 @@
           "category": "WARM"
         },
         {
-          "number": 9,
-          "count_total": 18,
-          "pct_total": 10.29,
-          "count_recent": 6,
-          "expected_recent": 6.4,
-          "deviation_total": -4.44,
-          "category": "WARM"
-        },
-        {
           "number": 16,
           "count_total": 18,
           "pct_total": 10.29,
@@ -3228,6 +3212,15 @@
           "expected_recent": 6.4,
           "deviation_total": -4.44,
           "category": "COLD"
+        },
+        {
+          "number": 7,
+          "count_total": 17,
+          "pct_total": 9.71,
+          "count_recent": 7,
+          "expected_recent": 6.4,
+          "deviation_total": -5.44,
+          "category": "WARM"
         },
         {
           "number": 23,
@@ -3254,15 +3247,6 @@
           "count_recent": 6,
           "expected_recent": 6.4,
           "deviation_total": -5.44,
-          "category": "WARM"
-        },
-        {
-          "number": 7,
-          "count_total": 16,
-          "pct_total": 9.14,
-          "count_recent": 6,
-          "expected_recent": 6.4,
-          "deviation_total": -6.44,
           "category": "WARM"
         },
         {
@@ -3302,11 +3286,11 @@
           "status": "RETRASADO"
         },
         {
-          "number": 34,
-          "current_gap": 17,
-          "avg_interval": 8.6,
-          "max_gap": 27,
-          "overdue_index": 1.99,
+          "number": 3,
+          "current_gap": 15,
+          "avg_interval": 5.7,
+          "max_gap": 15,
+          "overdue_index": 2.64,
           "status": "RETRASADO"
         },
         {
@@ -3316,14 +3300,6 @@
           "max_gap": 36,
           "overdue_index": 1.26,
           "status": "REGULAR"
-        },
-        {
-          "number": 5,
-          "current_gap": 12,
-          "avg_interval": 7.0,
-          "max_gap": 26,
-          "overdue_index": 1.72,
-          "status": "RETRASADO"
         },
         {
           "number": 15,
@@ -3342,6 +3318,14 @@
           "status": "REGULAR"
         },
         {
+          "number": 31,
+          "current_gap": 10,
+          "avg_interval": 6.7,
+          "max_gap": 27,
+          "overdue_index": 1.48,
+          "status": "REGULAR"
+        },
+        {
           "number": 38,
           "current_gap": 10,
           "avg_interval": 9.8,
@@ -3350,242 +3334,242 @@
           "status": "REGULAR"
         },
         {
-          "number": 3,
-          "current_gap": 9,
-          "avg_interval": 5.7,
-          "max_gap": 15,
-          "overdue_index": 1.58,
-          "status": "RETRASADO"
-        },
-        {
-          "number": 31,
-          "current_gap": 9,
-          "avg_interval": 6.5,
-          "max_gap": 27,
-          "overdue_index": 1.38,
-          "status": "REGULAR"
-        },
-        {
           "number": 29,
-          "current_gap": 7,
-          "avg_interval": 8.1,
+          "current_gap": 8,
+          "avg_interval": 8.0,
           "max_gap": 27,
-          "overdue_index": 0.87,
+          "overdue_index": 1.0,
           "status": "REGULAR"
         },
         {
           "number": 36,
-          "current_gap": 7,
+          "current_gap": 8,
           "avg_interval": 7.2,
           "max_gap": 24,
-          "overdue_index": 0.97,
+          "overdue_index": 1.12,
           "status": "REGULAR"
         },
         {
           "number": 17,
-          "current_gap": 6,
-          "avg_interval": 7.1,
+          "current_gap": 7,
+          "avg_interval": 7.4,
           "max_gap": 14,
-          "overdue_index": 0.85,
+          "overdue_index": 0.95,
           "status": "REGULAR"
         },
         {
           "number": 22,
-          "current_gap": 6,
+          "current_gap": 7,
           "avg_interval": 7.3,
           "max_gap": 26,
-          "overdue_index": 0.82,
+          "overdue_index": 0.96,
           "status": "REGULAR"
         },
         {
           "number": 8,
-          "current_gap": 5,
+          "current_gap": 6,
           "avg_interval": 6.0,
           "max_gap": 27,
-          "overdue_index": 0.83,
+          "overdue_index": 1.01,
           "status": "REGULAR"
         },
         {
           "number": 30,
-          "current_gap": 5,
-          "avg_interval": 10.4,
+          "current_gap": 6,
+          "avg_interval": 10.3,
           "max_gap": 34,
-          "overdue_index": 0.48,
+          "overdue_index": 0.58,
           "status": "FRECUENTE"
         },
         {
           "number": 13,
-          "current_gap": 4,
+          "current_gap": 5,
           "avg_interval": 6.8,
           "max_gap": 21,
-          "overdue_index": 0.59,
-          "status": "FRECUENTE"
+          "overdue_index": 0.74,
+          "status": "REGULAR"
         },
         {
           "number": 23,
-          "current_gap": 4,
+          "current_gap": 5,
           "avg_interval": 9.6,
           "max_gap": 27,
-          "overdue_index": 0.42,
+          "overdue_index": 0.52,
           "status": "FRECUENTE"
         },
         {
           "number": 24,
-          "current_gap": 4,
-          "avg_interval": 6.6,
+          "current_gap": 5,
+          "avg_interval": 6.5,
           "max_gap": 25,
-          "overdue_index": 0.61,
-          "status": "FRECUENTE"
+          "overdue_index": 0.76,
+          "status": "REGULAR"
         },
         {
           "number": 32,
-          "current_gap": 4,
-          "avg_interval": 7.9,
+          "current_gap": 5,
+          "avg_interval": 7.8,
           "max_gap": 26,
-          "overdue_index": 0.51,
+          "overdue_index": 0.64,
           "status": "FRECUENTE"
         },
         {
           "number": 11,
-          "current_gap": 3,
+          "current_gap": 4,
           "avg_interval": 5.9,
-          "max_gap": 22,
-          "overdue_index": 0.51,
+          "max_gap": 21,
+          "overdue_index": 0.68,
           "status": "FRECUENTE"
         },
         {
           "number": 26,
-          "current_gap": 3,
-          "avg_interval": 6.6,
+          "current_gap": 4,
+          "avg_interval": 6.5,
           "max_gap": 21,
-          "overdue_index": 0.46,
+          "overdue_index": 0.61,
           "status": "FRECUENTE"
         },
         {
           "number": 27,
-          "current_gap": 3,
-          "avg_interval": 8.0,
+          "current_gap": 4,
+          "avg_interval": 7.9,
           "max_gap": 40,
-          "overdue_index": 0.38,
+          "overdue_index": 0.51,
           "status": "FRECUENTE"
         },
         {
           "number": 35,
-          "current_gap": 3,
-          "avg_interval": 6.5,
+          "current_gap": 4,
+          "avg_interval": 6.4,
           "max_gap": 22,
-          "overdue_index": 0.46,
+          "overdue_index": 0.62,
           "status": "FRECUENTE"
         },
         {
           "number": 12,
-          "current_gap": 2,
-          "avg_interval": 9.0,
+          "current_gap": 3,
+          "avg_interval": 8.9,
           "max_gap": 37,
-          "overdue_index": 0.22,
+          "overdue_index": 0.34,
           "status": "FRECUENTE"
         },
         {
           "number": 25,
-          "current_gap": 2,
-          "avg_interval": 7.6,
+          "current_gap": 3,
+          "avg_interval": 7.5,
           "max_gap": 25,
-          "overdue_index": 0.26,
+          "overdue_index": 0.4,
           "status": "FRECUENTE"
         },
         {
           "number": 28,
-          "current_gap": 2,
+          "current_gap": 3,
           "avg_interval": 8.1,
           "max_gap": 23,
-          "overdue_index": 0.25,
+          "overdue_index": 0.37,
           "status": "FRECUENTE"
         },
         {
           "number": 39,
-          "current_gap": 2,
-          "avg_interval": 9.2,
+          "current_gap": 3,
+          "avg_interval": 9.1,
           "max_gap": 28,
-          "overdue_index": 0.22,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 1,
-          "current_gap": 1,
-          "avg_interval": 6.7,
-          "max_gap": 23,
-          "overdue_index": 0.15,
+          "overdue_index": 0.33,
           "status": "FRECUENTE"
         },
         {
           "number": 4,
-          "current_gap": 1,
-          "avg_interval": 6.7,
+          "current_gap": 2,
+          "avg_interval": 7.0,
           "max_gap": 32,
-          "overdue_index": 0.15,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 9,
-          "current_gap": 1,
-          "avg_interval": 9.5,
-          "max_gap": 31,
-          "overdue_index": 0.1,
+          "overdue_index": 0.29,
           "status": "FRECUENTE"
         },
         {
           "number": 18,
-          "current_gap": 1,
+          "current_gap": 2,
           "avg_interval": 6.6,
           "max_gap": 33,
-          "overdue_index": 0.15,
+          "overdue_index": 0.3,
           "status": "FRECUENTE"
         },
         {
           "number": 37,
-          "current_gap": 1,
+          "current_gap": 2,
           "avg_interval": 9.1,
           "max_gap": 29,
-          "overdue_index": 0.11,
+          "overdue_index": 0.22,
           "status": "FRECUENTE"
         },
         {
           "number": 6,
-          "current_gap": 0,
-          "avg_interval": 8.5,
+          "current_gap": 1,
+          "avg_interval": 8.9,
           "max_gap": 30,
+          "overdue_index": 0.11,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 10,
+          "current_gap": 1,
+          "avg_interval": 8.8,
+          "max_gap": 39,
+          "overdue_index": 0.11,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 19,
+          "current_gap": 1,
+          "avg_interval": 7.3,
+          "max_gap": 22,
+          "overdue_index": 0.14,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 21,
+          "current_gap": 1,
+          "avg_interval": 7.5,
+          "max_gap": 19,
+          "overdue_index": 0.13,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 1,
+          "current_gap": 0,
+          "avg_interval": 6.4,
+          "max_gap": 23,
+          "overdue_index": 0.0,
+          "status": "FRECUENTE"
+        },
+        {
+          "number": 5,
+          "current_gap": 0,
+          "avg_interval": 7.2,
+          "max_gap": 26,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
           "number": 7,
           "current_gap": 0,
-          "avg_interval": 10.8,
+          "avg_interval": 10.1,
           "max_gap": 27,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
-          "number": 10,
+          "number": 9,
           "current_gap": 0,
-          "avg_interval": 8.8,
-          "max_gap": 39,
+          "avg_interval": 9.1,
+          "max_gap": 31,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         },
         {
-          "number": 19,
+          "number": 34,
           "current_gap": 0,
-          "avg_interval": 7.3,
-          "max_gap": 22,
-          "overdue_index": 0.0,
-          "status": "FRECUENTE"
-        },
-        {
-          "number": 21,
-          "current_gap": 0,
-          "avg_interval": 7.6,
-          "max_gap": 19,
+          "avg_interval": 9.0,
+          "max_gap": 27,
           "overdue_index": 0.0,
           "status": "FRECUENTE"
         }
@@ -3616,19 +3600,11 @@
           "status": "RETRASADO"
         },
         {
-          "number": 34,
-          "current_gap": 17,
-          "avg_interval": 8.6,
-          "max_gap": 27,
-          "overdue_index": 1.99,
-          "status": "RETRASADO"
-        },
-        {
-          "number": 5,
-          "current_gap": 12,
-          "avg_interval": 7.0,
-          "max_gap": 26,
-          "overdue_index": 1.72,
+          "number": 3,
+          "current_gap": 15,
+          "avg_interval": 5.7,
+          "max_gap": 15,
+          "overdue_index": 2.64,
           "status": "RETRASADO"
         },
         {
@@ -3637,14 +3613,6 @@
           "avg_interval": 6.5,
           "max_gap": 31,
           "overdue_index": 1.7,
-          "status": "RETRASADO"
-        },
-        {
-          "number": 3,
-          "current_gap": 9,
-          "avg_interval": 5.7,
-          "max_gap": 15,
-          "overdue_index": 1.58,
           "status": "RETRASADO"
         }
       ],
@@ -3659,19 +3627,19 @@
         },
         {
           "pair": [
-            4,
-            17
+            3,
+            24
           ],
           "count": 7,
           "pct": 4.0
         },
         {
           "pair": [
-            3,
-            24
+            5,
+            34
           ],
-          "count": 7,
-          "pct": 4.0
+          "count": 6,
+          "pct": 3.43
         },
         {
           "pair": [
@@ -3723,14 +3691,23 @@
         },
         {
           "pair": [
-            3,
-            6
+            4,
+            17
           ],
           "count": 6,
           "pct": 3.43
         }
       ],
       "top_triplets": [
+        {
+          "triplet": [
+            7,
+            9,
+            34
+          ],
+          "count": 3,
+          "pct": 1.71
+        },
         {
           "triplet": [
             8,
@@ -3811,69 +3788,60 @@
           ],
           "count": 2,
           "pct": 1.14
-        },
-        {
-          "triplet": [
-            11,
-            23,
-            32
-          ],
-          "count": 2,
-          "pct": 1.14
         }
       ],
       "predictions": [
         {
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
-            7,
-            13,
-            14,
-            23,
-            26
+            1,
+            2,
+            26,
+            35,
+            37
           ],
           "superball": null,
-          "sum": 83,
-          "rationale": "Suma 83 en rango óptimo [79-114], balance par/impar equilibrado y dispersión controlada."
+          "sum": 101,
+          "rationale": "Suma 101 en rango óptimo [79-114], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
+            1,
             4,
             11,
-            25,
             26,
-            31
+            37
           ],
           "superball": null,
-          "sum": 97,
-          "rationale": "Incluye pareja frecuente [4, 25] y balotas en racha reciente con Superbalota caliente."
+          "sum": 79,
+          "rationale": "Incluye pareja frecuente [1, 37] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
           "numbers": [
+            2,
             3,
-            13,
-            15,
-            24,
-            34
+            18,
+            33,
+            35
           ],
           "superball": null,
-          "sum": 89,
-          "rationale": "Reversión a la media con rezagados [3, 34, 15] y anclas de alta frecuencia [24, 13]."
+          "sum": 91,
+          "rationale": "Reversión a la media con rezagados [2, 3, 33] y anclas de alta frecuencia [18, 35]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
             4,
-            11,
-            26,
+            19,
+            21,
             32,
-            39
+            36
           ],
           "superball": null,
           "sum": 112,
-          "rationale": "Optimización de premio individual: incluye balotas altas [32, 39] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "rationale": "Optimización de premio individual: incluye balotas altas [36, 32] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     }
