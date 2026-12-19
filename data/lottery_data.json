@@ -1,23 +1,23 @@
 {
   "metadata": {
     "title": "LottoAnalytics Colombia",
-    "last_updated": "2026-12-18T11:30:50.605286",
+    "last_updated": "2026-12-19T02:23:31.173908",
     "status": "online",
     "publication_status": {
       "baloto": {
-        "is_draw_day": false,
-        "status": "up_to_date",
-        "message": "Hoy no es día de sorteo de Baloto. Último sorteo registrado: 2026-12-16."
-      },
-      "revancha": {
-        "is_draw_day": false,
-        "status": "up_to_date",
-        "message": "Hoy no es día de sorteo de Revancha. Último sorteo registrado: 2026-12-16."
-      },
-      "miloto": {
         "is_draw_day": true,
         "status": "pending_verification",
-        "message": "Sorteo de hoy (2026-12-18) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+        "message": "Sorteo de hoy (2026-12-19) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+      },
+      "revancha": {
+        "is_draw_day": true,
+        "status": "pending_verification",
+        "message": "Sorteo de hoy (2026-12-19) aún pendiente en web oficial. Se activará la re-verificación a la hora siguiente."
+      },
+      "miloto": {
+        "is_draw_day": false,
+        "status": "up_to_date",
+        "message": "Hoy no es día de sorteo de Miloto. Último sorteo registrado: 2026-12-17."
       }
     },
     "sync_info": {
@@ -47,7 +47,7 @@
         ],
         "superball": 9,
         "jackpot": null,
-        "updated_at": "2026-12-18T11:30:51.681298"
+        "updated_at": "2026-12-19T02:23:31.817256"
       },
       "recent_draws": [
         {
@@ -63,7 +63,7 @@
           ],
           "superball": 9,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.681298"
+          "updated_at": "2026-12-19T02:23:31.817256"
         },
         {
           "game": "baloto",
@@ -78,7 +78,7 @@
           ],
           "superball": 14,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.690363"
+          "updated_at": "2026-12-19T02:23:31.908198"
         },
         {
           "game": "baloto",
@@ -93,7 +93,7 @@
           ],
           "superball": 10,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.699067"
+          "updated_at": "2026-12-19T02:23:31.955037"
         },
         {
           "game": "baloto",
@@ -108,7 +108,7 @@
           ],
           "superball": 8,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.707792"
+          "updated_at": "2026-12-19T02:23:31.967250"
         },
         {
           "game": "baloto",
@@ -123,7 +123,7 @@
           ],
           "superball": 15,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.716442"
+          "updated_at": "2026-12-19T02:23:31.979201"
         },
         {
           "game": "baloto",
@@ -1309,54 +1309,54 @@
         {
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
-            6,
             9,
+            10,
             20,
-            26,
-            35
+            31,
+            39
           ],
-          "superball": 2,
-          "sum": 96,
-          "rationale": "Suma 96 en rango óptimo [89-129], balance par/impar equilibrado y dispersión controlada."
+          "superball": 15,
+          "sum": 109,
+          "rationale": "Suma 109 en rango óptimo [89-129], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
-            6,
-            13,
+            4,
             15,
-            28,
-            30
+            18,
+            30,
+            41
           ],
-          "superball": 10,
-          "sum": 92,
-          "rationale": "Incluye pareja frecuente [28, 30] y balotas en racha reciente con Superbalota caliente."
+          "superball": 9,
+          "sum": 108,
+          "rationale": "Incluye pareja frecuente [4, 15] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
           "numbers": [
-            7,
+            5,
+            16,
             18,
             21,
-            28,
-            43
+            41
           ],
           "superball": 4,
-          "sum": 117,
-          "rationale": "Reversión a la media con rezagados [28, 43, 21] y anclas de alta frecuencia [18, 7]."
+          "sum": 101,
+          "rationale": "Reversión a la media con rezagados [21, 41, 5] y anclas de alta frecuencia [16, 18]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
             4,
-            15,
-            28,
+            12,
+            33,
             37,
-            43
+            40
           ],
-          "superball": 15,
-          "sum": 127,
-          "rationale": "Optimización de premio individual: incluye balotas altas [43, 37] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "superball": 11,
+          "sum": 126,
+          "rationale": "Optimización de premio individual: incluye balotas altas [33, 40, 37] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     },
@@ -1380,7 +1380,7 @@
         ],
         "superball": 6,
         "jackpot": null,
-        "updated_at": "2026-12-18T11:30:51.685916"
+        "updated_at": "2026-12-19T02:23:31.827079"
       },
       "recent_draws": [
         {
@@ -1396,7 +1396,7 @@
           ],
           "superball": 6,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.685916"
+          "updated_at": "2026-12-19T02:23:31.827079"
         },
         {
           "game": "revancha",
@@ -1411,7 +1411,7 @@
           ],
           "superball": 4,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.694734"
+          "updated_at": "2026-12-19T02:23:31.935846"
         },
         {
           "game": "revancha",
@@ -1426,7 +1426,7 @@
           ],
           "superball": 4,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.703355"
+          "updated_at": "2026-12-19T02:23:31.961040"
         },
         {
           "game": "revancha",
@@ -1441,7 +1441,7 @@
           ],
           "superball": 14,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.712141"
+          "updated_at": "2026-12-19T02:23:31.973267"
         },
         {
           "game": "revancha",
@@ -1456,7 +1456,7 @@
           ],
           "superball": 8,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:51.720809"
+          "updated_at": "2026-12-19T02:23:31.985306"
         },
         {
           "game": "revancha",
@@ -2618,28 +2618,28 @@
         {
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
-            7,
-            17,
-            22,
-            24,
-            41
+            1,
+            5,
+            12,
+            30,
+            39
           ],
-          "superball": 13,
-          "sum": 111,
-          "rationale": "Suma 111 en rango óptimo [86-131], balance par/impar equilibrado y dispersión controlada."
+          "superball": 11,
+          "sum": 87,
+          "rationale": "Suma 87 en rango óptimo [86-131], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
-            4,
-            7,
             12,
-            33,
-            39
+            20,
+            24,
+            29,
+            33
           ],
-          "superball": 15,
-          "sum": 95,
-          "rationale": "Incluye pareja frecuente [7, 33] y balotas en racha reciente con Superbalota caliente."
+          "superball": 3,
+          "sum": 118,
+          "rationale": "Incluye pareja frecuente [20, 29] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
@@ -2647,25 +2647,25 @@
             3,
             8,
             20,
-            25,
+            29,
             41
           ],
-          "superball": 7,
-          "sum": 97,
-          "rationale": "Reversión a la media con rezagados [3, 20, 41] y anclas de alta frecuencia [8, 25]."
+          "superball": 16,
+          "sum": 101,
+          "rationale": "Reversión a la media con rezagados [3, 41, 20] y anclas de alta frecuencia [8, 29]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
             1,
-            6,
+            2,
+            23,
             33,
-            38,
-            42
+            38
           ],
           "superball": 10,
-          "sum": 120,
-          "rationale": "Optimización de premio individual: incluye balotas altas [33, 42, 38] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "sum": 97,
+          "rationale": "Optimización de premio individual: incluye balotas altas [38, 33] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     },
@@ -2689,7 +2689,7 @@
         ],
         "superball": null,
         "jackpot": null,
-        "updated_at": "2026-12-18T11:30:52.884464"
+        "updated_at": "2026-12-19T02:23:32.779933"
       },
       "recent_draws": [
         {
@@ -2705,7 +2705,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.884464"
+          "updated_at": "2026-12-19T02:23:32.779933"
         },
         {
           "game": "miloto",
@@ -2720,7 +2720,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.889978"
+          "updated_at": "2026-12-19T02:23:32.787602"
         },
         {
           "game": "miloto",
@@ -2735,7 +2735,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.894531"
+          "updated_at": "2026-12-19T02:23:32.794175"
         },
         {
           "game": "miloto",
@@ -2750,7 +2750,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.899099"
+          "updated_at": "2026-12-19T02:23:32.800712"
         },
         {
           "game": "miloto",
@@ -2765,7 +2765,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.903644"
+          "updated_at": "2026-12-19T02:23:32.806947"
         },
         {
           "game": "miloto",
@@ -2780,7 +2780,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.908233"
+          "updated_at": "2026-12-19T02:23:32.813273"
         },
         {
           "game": "miloto",
@@ -2795,7 +2795,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.912782"
+          "updated_at": "2026-12-19T02:23:32.819559"
         },
         {
           "game": "miloto",
@@ -2810,7 +2810,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.917282"
+          "updated_at": "2026-12-19T02:23:32.826000"
         },
         {
           "game": "miloto",
@@ -2825,7 +2825,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.921798"
+          "updated_at": "2026-12-19T02:23:32.832419"
         },
         {
           "game": "miloto",
@@ -2840,7 +2840,7 @@
           ],
           "superball": null,
           "jackpot": null,
-          "updated_at": "2026-12-18T11:30:52.926365"
+          "updated_at": "2026-12-19T02:23:32.838745"
         }
       ],
       "sum_metrics": {
@@ -3778,54 +3778,54 @@
         {
           "strategy": "Equilibrada (Gauss + Paridad)",
           "numbers": [
-            10,
+            4,
             12,
-            21,
             27,
-            33
+            31,
+            32
           ],
           "superball": null,
-          "sum": 103,
-          "rationale": "Suma 103 en rango óptimo [80-114], balance par/impar equilibrado y dispersión controlada."
+          "sum": 106,
+          "rationale": "Suma 106 en rango óptimo [80-114], balance par/impar equilibrado y dispersión controlada."
         },
         {
           "strategy": "Tendencia Caliente (Momentum)",
           "numbers": [
-            5,
+            4,
             7,
-            20,
-            33,
+            10,
+            25,
             34
           ],
           "superball": null,
-          "sum": 99,
-          "rationale": "Incluye pareja frecuente [5, 34] y balotas en racha reciente con Superbalota caliente."
+          "sum": 80,
+          "rationale": "Incluye pareja frecuente [4, 25] y balotas en racha reciente con Superbalota caliente."
         },
         {
           "strategy": "Reversión a la Media (Rezagados)",
           "numbers": [
+            1,
             11,
-            15,
-            24,
-            27,
+            16,
+            26,
             32
           ],
           "superball": null,
-          "sum": 109,
-          "rationale": "Reversión a la media con rezagados [32, 27, 11] y anclas de alta frecuencia [15, 24]."
+          "sum": 86,
+          "rationale": "Reversión a la media con rezagados [32, 11, 16] y anclas de alta frecuencia [1, 26]."
         },
         {
           "strategy": "Anti-Aglomeración (Teoría de Juegos)",
           "numbers": [
             1,
-            10,
-            31,
+            5,
             32,
+            35,
             36
           ],
           "superball": null,
-          "sum": 110,
-          "rationale": "Optimización de premio individual: incluye balotas altas [36, 32] fuera del rango de cumpleaños (1-31) para no compartir pozo."
+          "sum": 109,
+          "rationale": "Optimización de premio individual: incluye balotas altas [36, 35, 32] fuera del rango de cumpleaños (1-31) para no compartir pozo."
         }
       ]
     }
